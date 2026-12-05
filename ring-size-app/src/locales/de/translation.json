@@ -1,0 +1,98 @@
+{
+  "welcome": {
+    "title": "Willkommen",
+    "description": "Finden Sie Ihre Ringgröße in wenigen Sekunden.",
+    "continue": "Weiter",
+    "features": {
+      "finger": "Bestimmen Sie Ihre Ringgröße anhand eines Fotos Ihres Fingers.",
+      "ring": "Bestimmen Sie Ihre Ringgröße anhand eines Fotos eines vorhandenen Rings.",
+      "card": "Verwenden Sie eine beliebige Bankkarte als Referenz für eine präzise Skalierung.",
+      "ai": "KI-gestützte Analyse für eine schnelle und einfache Bestimmung der Ringgröße."
+    }
+  },
+  "camera": {
+    "chooseMode": "Modus auswählen",
+    "finger": "Finger messen",
+    "fingerDescription": "Ermitteln Sie Ihre Ringgröße anhand eines Fotos Ihres Fingers.",
+    "ring": "Ring messen",
+    "ringDescription": "Ermitteln Sie Ihre Ringgröße anhand eines Fotos eines vorhandenen Rings.",
+    "permissionTitle": "Kamerazugriff erforderlich",
+    "permissionDescription": "Erlauben Sie Ihrem Browser den Kamerazugriff. Sie können auch über die Galerie-Schaltfläche ein Foto auswählen.",
+    "permissionDenied": "Der Kamerazugriff wurde abgelehnt. Erlauben Sie ihn in den Website-Einstellungen Ihres Browsers oder wählen Sie ein Foto über die Galerie-Schaltfläche aus.",
+    "allowCamera": "Kamera erlauben"
+  },
+  "common": {
+    "back": "Zurück",
+    "close": "Schließen"
+  },
+  "result": {
+    "title": "Ringgröße gefunden",
+    "errorTitle": "Foto konnte nicht analysiert werden",
+    "subtitle": "Hier sind Ihre geschätzten Maße.",
+    "euSize": "EU-Größe",
+    "usSize": "US-Größe",
+    "diameter": "Innendurchmesser",
+    "tryAgain": "Erneut versuchen"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "general": "Allgemein",
+    "information": "Informationen",
+    "language": "Sprache",
+    "photoGuide": "Fotoanleitung",
+    "privacy": "Datenschutzerklärung",
+    "rate": "App bewerten",
+    "about": "Über die App",
+    "aboutDialog": {
+      "title": "Über Ring Size Measurement",
+      "description": "Ring Size Measurement ist eine KI-gestützte Anwendung, die anhand eines Fotos eine Ringgröße schätzt. Die Anwendung analysiert ein Bild und erstellt eine ungefähre Ringgrößenschätzung.",
+      "webDemoHeading": "Hinweis zur Web-Demo",
+      "webDemoDescription": "Sie verwenden eine für Webbrowser angepasste Demoversion. Einige Funktionen der vollständigen mobilen Anwendung sind in dieser Demo möglicherweise nicht verfügbar.",
+      "disclaimer": "Die Ergebnisse sind Schätzungen und sollten nicht als professionelle Messungen betrachtet werden."
+    },
+    "webDemoDialog": {
+      "title": "Web-Demo",
+      "description": "Diese Funktion ist in der Web-Demo nicht verfügbar.\n\nDies ist eine Demoversion der Anwendung. Weitere Informationen oder Funktionen werden hier nicht angeboten."
+    },
+    "photoGuideScreen": {
+      "title": "Fotoanleitung",
+      "intro": "Für eine brauchbare Schätzung sollte der Ring neben einer Standard-Bankkarte liegen und auf dem Foto klar erkennbar sein.",
+      "stepsTitle": "So nehmen Sie das Foto auf",
+      "steps": {
+        "place": {
+          "title": "Ring platzieren",
+          "description": "Legen Sie den Ring flach neben eine Standard-Bankkarte. Der ganze Ring und die Karte müssen sichtbar sein."
+        },
+        "camera": {
+          "title": "Kamera ausrichten",
+          "description": "Halten Sie die Kamera über Ring und Karte. Halten Sie das Telefon gerade und richten Sie beide zusammen im Bild aus."
+        },
+        "lighting": {
+          "title": "Für gutes Licht sorgen",
+          "description": "Nutzen Sie helles, gleichmäßiges Licht. Vermeiden Sie dunkle Schatten und Spiegelungen."
+        },
+        "focus": {
+          "title": "Foto scharf halten",
+          "description": "Halten Sie das Telefon ruhig und tippen Sie bei Bedarf zum Fokussieren auf den Bildschirm. Vermeiden Sie unscharfe Fotos."
+        },
+        "frame": {
+          "title": "Bild gut ausfüllen",
+          "description": "Ring und Karte sollen groß und deutlich zu sehen sein; nichts darf abgeschnitten sein."
+        }
+      },
+      "checklistTitle": "Vor der Aufnahme prüfen",
+      "checklist": {
+        "ringAndCard": "Ring und Standard-Bankkarte sind beide sichtbar.",
+        "brightAndSharp": "Das Foto ist hell und scharf.",
+        "fullyVisible": "Ring und Karte sind vollständig im Bild."
+      }
+    }
+  },
+  "language": {
+    "title": "Sprache"
+  },
+  "loading": {
+  "title": "Foto wird analysiert",
+  "description": "Unsere KI analysiert Ihr Bild und ermittelt Ihre Ringgröße. Dies dauert in der Regel nur wenige Sekunden."
+}
+}

@@ -1,0 +1,98 @@
+{
+  "welcome": {
+    "title": "Welcome",
+    "description": "Find your ring size in a few seconds.",
+    "continue": "Continue",
+    "features": {
+      "finger": "Measure your ring size from a photo of your finger.",
+      "ring": "Measure your ring size from a photo of an existing ring.",
+      "card": "Use any standard bank card as a reference for accurate scaling.",
+      "ai": "Powered by AI for fast and easy ring size estimation."
+    }
+  },
+  "camera": {
+    "chooseMode": "Choose Mode",
+    "finger": "Measure Finger",
+    "fingerDescription": "Estimate ring size from your finger.",
+    "ring": "Measure Ring",
+    "ringDescription": "Estimate ring size from an existing ring.",
+    "permissionTitle": "Camera access needed",
+    "permissionDescription": "Allow your browser to use the camera. You can also choose a photo using the gallery button.",
+    "permissionDenied": "Camera access was denied. Allow it in your browser site settings, or choose a photo using the gallery button.",
+    "allowCamera": "Allow camera"
+  },
+  "language": {
+    "title": "Language"
+  },
+  "common": {
+    "back": "Back",
+    "close": "Close"
+  },
+  "result": {
+    "title": "Ring Size Found",
+    "errorTitle": "Couldn't Analyze Photo",
+    "subtitle": "Here are your estimated measurements.",
+    "euSize": "EU Size",
+    "usSize": "US Size",
+    "diameter": "Inner Diameter",
+    "tryAgain": "Try Again"
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "information": "Information",
+    "language": "Language",
+    "photoGuide": "Photo Guide",
+    "privacy": "Privacy Policy",
+    "rate": "Rate App",
+    "about": "About",
+    "aboutDialog": {
+      "title": "About Ring Size Measurement",
+      "description": "Ring Size Measurement is an AI-assisted application designed to estimate a ring size from a photograph. The application analyzes an image to provide an approximate ring-size estimate.",
+      "webDemoHeading": "Web Demo Notice",
+      "webDemoDescription": "You are using a demonstration version adapted for web browsers. Some features available in the full mobile application may be unavailable in this demo.",
+      "disclaimer": "Results are estimates and should not be treated as professional measurements."
+    },
+    "webDemoDialog": {
+      "title": "Web Demo",
+      "description": "This feature is not available in the Web demo.\n\nThis is a demonstration version of the application. No additional information or functionality is provided here."
+    },
+    "photoGuideScreen": {
+      "title": "Photo Guide",
+      "intro": "For a useful estimate, place the ring next to a standard bank card and make sure both are clear in the photo.",
+      "stepsTitle": "Take your photo",
+      "steps": {
+        "place": {
+          "title": "Place the ring",
+          "description": "Set the ring flat beside a standard bank card. Keep the full ring and card visible."
+        },
+        "camera": {
+          "title": "Position the camera",
+          "description": "Hold the camera above the ring and card. Keep the phone level and frame both together."
+        },
+        "lighting": {
+          "title": "Use good lighting",
+          "description": "Use bright, even light. Avoid dark shadows or glare."
+        },
+        "focus": {
+          "title": "Keep the photo sharp",
+          "description": "Hold the phone steady and tap to focus if needed. Avoid blurry photos."
+        },
+        "frame": {
+          "title": "Fill the frame",
+          "description": "Make the ring and card large enough to see clearly, with nothing cut off."
+        }
+      },
+      "checklistTitle": "Before you take the photo",
+      "checklist": {
+        "ringAndCard": "The ring and standard bank card are both visible.",
+        "brightAndSharp": "The photo is bright and in focus.",
+        "fullyVisible": "The ring and card are fully inside the frame."
+      }
+    }
+  },
+  "loading": {
+  "title": "Analyzing Your Photo",
+  "description": "Our AI is analyzing your image and calculating your ring size. This usually takes just a few seconds."
+}
+}
